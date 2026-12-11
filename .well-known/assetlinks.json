@@ -1,9 +1,8 @@
-
 [{
       "relation": ["delegate_permission/common.handle_all_urls"],
       "target": {
         "namespace": "android_app",
-        "package_name": "app.netlify.chessgrade.twa",
-        "sha256_cert_fingerprints": ["25:7B:89:C5:2B:C7:3A:9B:FB:B4:52:7D:2F:B2:12:A2:05:F3:B6:E5:33:EF:EC:20:18:5D:E0:FD:75:9E:54:18"]
+        "package_name": "io.github.swarter33_netizen.twa",
+        "sha256_cert_fingerprints": ["1A:E5:FC:2A:98:09:B7:02:96:19:2C:49:91:D9:0C:67:86:01:3B:1C:F5:AD:FB:A7:78:83:C9:79:3E:AC:3D:53"]
       }
     }]
