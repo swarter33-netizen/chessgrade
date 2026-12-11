@@ -1,7 +1,7 @@
 // Базовый service worker для ChessGrade.
 // Кэширует оболочку приложения, чтобы оно открывалось без сети.
 // Запросы к Firebase, MQTT и другим сайтам не трогает.
-const CACHE = 'chessgrade-v1';
+const CACHE = 'chessgrade-v2';
 const SHELL = [
   './',
   './index.html',
